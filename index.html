@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第五宇宙▫︎◇ｭ!星23区画語 辞書</title>
+<style>
+
+  @font-face{
+    font-family: 'Ruthylri Script';
+    src: url(data:font/woff2;base64,d09GMgABAAAAAAToAAoAAAAADCwAAASdAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAAcAqNHIhaATYCJAN6C0IABCAFg1EHggMb8QhRlAxKHuSLAtuWbE2LunQxgzRl0Qj9cih20cGP/MyUNYrKia7RzGws9NaPbfovIVXZoKXmMHGH7rvo4ah6UtH5v9wNW374QRqTwoBujcU9X6QFXtxLPB4ejuX71xi1zbu1ikOnB7qgYbbAWmSjjaxsPs81719ECh/QcSXvzWY6wIhAWf4/g9r3a2rvz4YVoIsCcpmMv7hIdwn/vJTZlSWBSuqAHQmNilnV1VVXOCDZSlVn4poK1xGa7lU+IlCJKbxEGgEbgrECQU9X3zUF/jPBvIgTco1LJBWjuLkgxHREh8cZ6VEwtzgFGslKc9/6/wC4VN8iNEv9F/+/d98xR23VF8EI81n2Q2aF++QAdAduBA1BqDdglI5CgIAYjistMOIXTxWxeAouej5J0yroCGEqpyDF8VRtpCkq7ldFqRR7HlVSmM+JQBSinTUIYakg5WALhVLTIxGHk+My0sLhVGsg4PMxjMXi9weDLCtgu7cz03+qMGafsqVqZemgqrnS1RYLvPPam0M41I6E1El4CteaJaj4HLGLLZSpnDi03jmq8fb2GoSQfSNH5OYJw/iULU1Wlg2qmhvbtyYJiEuM9mRCutDBuG7t7bHTWRyeViP2xnZ3F59ZWp4d7/Em5FSUZcVlRiIBXyjEWMJhf5Dj2P4ahDCw072PH3xh77aalLpHdzExCv1GYIyvWgi9Qo6sqvateawxN9rfDJWyKtBLVZWKaIuF1vaiEG1/EhcRldzpXwi9KOW2P3m5XW2x0C/3y8EvwL2cDysoHpS248CdB4FLtlH/5Jj+pH7CArNt7GQJu21oqPHreAOdRp1WoPmZtce1xeAHbabPpyQPE2VGIXTirxcE3XdS77TU07E13PW8BAqcpC/VuTT14XlDq/3A1nez9pLakhbt1o02v2yAtvvinVru/nEf+CGr+LTOtPs0m3dj+7WifudMM/qBD8yRzNZxRCoiyfvQ863s2nbHTqtlfs1LO4DecbhvvaVx/dtSFvhZPuX3uZPTOhZDfK5EzhvJfztVnz//IVQ++jwXEN1Hzj2qOUikxuLroZN18Iftm81k4cSS2JLxUwsalvvDSfK9PHj58t8vWpHYNXaX9jXx/Lid2ue8Ri2UVgxkGV5vgblGwv1gM56cUriS7sffBw8p74yZOZdCtgAX0/uOtjwn73HmPPt5jWn7ebY8n9inPlYIXXIzG+43HgaxbSfHDF3utxxRfwCe1b/cY5f9pwR4BTkIUHC62D3ka+A6BIGYoCEgexyBz/8OS9EBy4JT9SYuEQQAAIYOtVXCm3Tb2MRldsyyU1ixdoKWZJdQqbxYKlYLFEoJBOLQ17JjWrPtlHQr7US803aJWD/3l+JDq7o2nNI6+p1e/M/2xtLzQL0akNzTFxl/JB7lE6vkiztCtE4rNEnVIkALh/My5kPRPIFOyuI9HmjXJpAsXmK698Xz1BqRQr6X0U2wxQwQeCkuAChIUKDBgAUHHgJESJChQIUGPYwwwwo7nHDDCz+CCFH0CE9E6VlbG9YWNhy48OAjQIgIMRKkyJCjQIkaDVp06DFgxFQyY8+00u6TIwA=) format('woff2');
+    font-weight: normal;
+    font-style: normal;
+  }
+
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,400;1,9..144,600&family=Zen+Maru+Gothic:wght@300;500;700&family=JetBrains+Mono:wght@400;600&display=swap');
+
+  :root{
+    --cream: #FAF3EA;
+    --cream-deep: #F1E7D8;
+    --ink: #3E2F35;
+    --rose: #D98C82;
+    --sage: #8FA888;
+    --lavender: #B7A2C9;
+    --gold: #CE9A4C;
+    --line: rgba(62,47,53,0.12);
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Zen Maru Gothic', sans-serif;
+    font-weight:300;
+    line-height:1.9;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  .word{
+    font-family:'Fraunces', serif;
+    font-style:italic;
+  }
+
+  .mono{
+    font-family:'JetBrains Mono', monospace;
+    font-style:normal;
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    min-height:78vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:60px 24px;
+    overflow:hidden;
+    background:
+      radial-gradient(ellipse 60% 50% at 50% 30%, rgba(183,162,201,0.18), transparent 70%),
+      radial-gradient(ellipse 50% 40% at 70% 70%, rgba(217,140,130,0.12), transparent 70%),
+      var(--cream);
+  }
+
+  .ripple-field{
+    position:absolute;
+    inset:0;
+    pointer-events:none;
+  }
+  .ripple{
+    position:absolute;
+    border-radius:50%;
+    border:1px solid rgba(183,162,201,0.35);
+    animation: rippleOut 7s ease-out infinite;
+  }
+  @keyframes rippleOut{
+    0%{ transform:scale(0.3); opacity:0; }
+    15%{ opacity:0.7; }
+    100%{ transform:scale(2.2); opacity:0; }
+  }
+
+  .eyebrow{
+    font-family:'JetBrains Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.22em;
+    color:var(--lavender);
+    text-transform:uppercase;
+    margin-bottom:18px;
+    z-index:1;
+  }
+
+  h1.title{
+    font-family:'Fraunces', serif;
+    font-weight:500;
+    font-style:italic;
+    font-size:clamp(34px, 6vw, 68px);
+    margin:0 0 10px;
+    color:var(--ink);
+    z-index:1;
+  }
+
+  .title-native{
+    font-family:'Zen Maru Gothic', sans-serif;
+    font-weight:700;
+    font-size:clamp(20px, 3vw, 28px);
+    color:var(--rose);
+    margin:0 0 26px;
+    z-index:1;
+  }
+
+  .tagline{
+    max-width:520px;
+    font-size:16px;
+    color:rgba(62,47,53,0.75);
+    z-index:1;
+  }
+
+  .scroll-hint{
+    margin-top:44px;
+    font-family:'JetBrains Mono', monospace;
+    font-size:11px;
+    letter-spacing:0.15em;
+    color:rgba(62,47,53,0.4);
+    z-index:1;
+  }
+
+  .script-toggle-wrap{
+    position:relative;
+    z-index:1;
+    margin-top:30px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+  .script-toggle{
+    font-family:'JetBrains Mono', monospace;
+    font-size:11px;
+    letter-spacing:0.08em;
+    padding:8px 16px;
+    border-radius:20px;
+    border:1px solid var(--line);
+    background:#fff;
+    color:var(--ink);
+    cursor:pointer;
+    transition:all 0.2s ease;
+  }
+  .script-toggle:hover{ border-color:var(--rose); }
+  .script-toggle.active{
+    background:var(--ink);
+    color:var(--cream);
+    border-color:var(--ink);
+  }
+
+  body.script-mode .word,
+  body.script-mode .story-conlang,
+  body.script-mode .card-word,
+  body.script-mode .grammar-mark,
+  body.script-mode .phrase-chip .word{
+    font-family:'Ruthylri Script', sans-serif;
+    font-style:normal;
+    letter-spacing:0.06em;
+  }
+  body.script-mode .title{
+    font-family:'Ruthylri Script', sans-serif;
+    font-style:normal;
+    letter-spacing:0.08em;
+  }
+  body.script-mode .story-conlang{ font-size:26px; }
+  body.script-mode .card-word{ font-size:28px; }
+  body.script-mode .phrase-chip .word{ font-size:22px; }
+  body.script-mode .title{ font-size:clamp(40px, 7vw, 78px); }
+
+  /* ---------- SECTION GENERIC ---------- */
+  section{
+    padding:90px 24px;
+    max-width:900px;
+    margin:0 auto;
+  }
+
+  .section-head{
+    text-align:center;
+    margin-bottom:56px;
+  }
+  .section-eyebrow{
+    font-family:'JetBrains Mono', monospace;
+    font-size:11px;
+    letter-spacing:0.2em;
+    text-transform:uppercase;
+    color:var(--sage);
+    margin-bottom:12px;
+  }
+  .section-title{
+    font-family:'Fraunces', serif;
+    font-style:italic;
+    font-weight:500;
+    font-size:clamp(26px, 4vw, 38px);
+    margin:0;
+  }
+
+  /* ---------- STORY ---------- */
+  .story{
+    background:var(--cream-deep);
+    border-radius:2px;
+  }
+  .story.dark{
+    background:#2E2530;
+    color:#EDE3E8;
+  }
+  .story.dark .story-title-native{ color:var(--gold); }
+  .story.dark .story-title-jp{ color:rgba(237,227,232,0.55); }
+  .story.dark .story-line{ border-bottom-color:rgba(237,227,232,0.14); }
+  .story.dark .story-conlang{ color:#EDE3E8; }
+  .story.dark .story-conlang .echo{ color:#C9A6D6; }
+  .story.dark .story-jp{ color:rgba(237,227,232,0.6); }
+  .story-intro{
+    text-align:center;
+    max-width:560px;
+    margin:0 auto 44px;
+    font-size:14px;
+    color:rgba(237,227,232,0.7);
+  }
+  .story-inner{
+    max-width:640px;
+    margin:0 auto;
+  }
+  .story-title-native{
+    text-align:center;
+    font-family:'Fraunces', serif;
+    font-style:italic;
+    font-size:22px;
+    color:var(--rose);
+    margin-bottom:4px;
+  }
+  .story-title-jp{
+    text-align:center;
+    font-size:14px;
+    color:rgba(62,47,53,0.6);
+    margin-bottom:52px;
+  }
+  .story-line{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    margin-bottom:38px;
+    padding-bottom:38px;
+    border-bottom:1px dashed var(--line);
+  }
+  .story-line:last-child{
+    border-bottom:none;
+    margin-bottom:0;
+    padding-bottom:0;
+  }
+  .story-conlang{
+    font-family:'Fraunces', serif;
+    font-style:italic;
+    font-size:19px;
+    color:var(--ink);
+    margin-bottom:10px;
+  }
+  .story-conlang .echo{
+    color:var(--lavender);
+    cursor:default;
+    position:relative;
+  }
+  .story-jp{
+    font-size:14px;
+    color:rgba(62,47,53,0.65);
+  }
+
+  /* ---------- DICTIONARY ---------- */
+  .phrase-strip{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+    max-width:760px;
+    margin:0 auto;
+  }
+  .phrase-chip{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:4px;
+    padding:14px 18px;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:6px;
+    min-width:120px;
+  }
+  .phrase-chip .word{
+    font-size:17px;
+    color:var(--rose);
+  }
+  .phrase-chip .jp{
+    font-size:12px;
+    color:rgba(62,47,53,0.6);
+  }
+
+  .controls{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    justify-content:center;
+    margin-bottom:14px;
+  }
+  .tag-btn{
+    font-family:'JetBrains Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.05em;
+    padding:8px 16px;
+    border-radius:20px;
+    border:1px solid var(--line);
+    background:transparent;
+    color:var(--ink);
+    cursor:pointer;
+    transition:all 0.2s ease;
+  }
+  .tag-btn:hover{ border-color:var(--rose); }
+  .tag-btn.active{
+    background:var(--ink);
+    color:var(--cream);
+    border-color:var(--ink);
+  }
+
+  .search-wrap{
+    display:flex;
+    justify-content:center;
+    margin-bottom:50px;
+  }
+  #search{
+    width:100%;
+    max-width:340px;
+    padding:11px 18px;
+    border-radius:20px;
+    border:1px solid var(--line);
+    background:#fff;
+    font-family:'Zen Maru Gothic', sans-serif;
+    font-size:14px;
+    color:var(--ink);
+    outline:none;
+  }
+  #search:focus{ border-color:var(--lavender); }
+
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill, minmax(230px, 1fr));
+    gap:16px;
+  }
+
+  .card{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:4px;
+    padding:20px;
+    transition:transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .card:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 24px rgba(62,47,53,0.06);
+  }
+  .card-word{
+    font-family:'Fraunces', serif;
+    font-style:italic;
+    font-size:22px;
+    color:var(--rose);
+    margin-bottom:6px;
+  }
+  .card-pos{
+    display:inline-block;
+    font-family:'JetBrains Mono', monospace;
+    font-size:10px;
+    letter-spacing:0.08em;
+    color:var(--sage);
+    text-transform:uppercase;
+    margin-bottom:10px;
+  }
+  .card-meanings{
+    margin:0;
+    padding-left:0;
+    list-style:none;
+    font-size:13px;
+    color:rgba(62,47,53,0.8);
+  }
+  .card-meanings li{
+    padding:3px 0;
+  }
+  .card-meanings li::before{
+    content:"·";
+    color:var(--lavender);
+    margin-right:6px;
+  }
+
+  .empty-state{
+    text-align:center;
+    color:rgba(62,47,53,0.45);
+    font-size:14px;
+    padding:40px 0;
+    display:none;
+  }
+
+  /* ---------- GRAMMAR ---------- */
+  .grammar-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+    margin-bottom:40px;
+  }
+  @media (max-width:560px){ .grammar-grid{ grid-template-columns:1fr; } }
+  .grammar-row{
+    display:flex;
+    align-items:baseline;
+    gap:14px;
+    padding:14px 18px;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:4px;
+  }
+  .grammar-mark{
+    font-family:'Fraunces', serif;
+    font-style:italic;
+    font-size:20px;
+    color:var(--gold);
+    min-width:32px;
+  }
+  .grammar-desc{
+    font-size:13px;
+    color:rgba(62,47,53,0.8);
+  }
+
+  .echo-note{
+    text-align:center;
+    max-width:480px;
+    margin:0 auto;
+    padding:30px 24px;
+    background:var(--cream-deep);
+    border-radius:4px;
+    font-size:14px;
+    color:rgba(62,47,53,0.75);
+  }
+  .echo-note .word{
+    color:var(--lavender);
+    font-size:18px;
+  }
+
+  footer{
+    text-align:center;
+    padding:50px 24px 70px;
+    font-family:'JetBrains Mono', monospace;
+    font-size:11px;
+    letter-spacing:0.1em;
+    color:rgba(62,47,53,0.4);
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="ripple-field" id="rippleField"></div>
+  <div class="eyebrow">A LANGUAGE OF THE RUTHYLRI</div>
+  <h1 class="title">myl thyl ruma゛</h1>
+  <div class="title-native">第五宇宙▫︎◇ｭ!星23区画語 辞書</div>
+  <p class="tagline">やさしさを分け合う者 ── ruthylri(ルスュルリ)の言葉。残響と、分かち合いと、言葉にしきれない震えのための言葉。</p>
+  <div class="scroll-hint">↓ scroll to explore</div>
+  <div class="script-toggle-wrap">
+    <button class="script-toggle" id="scriptToggle">独自の文字で表示 (ruthylri script)</button>
+  </div>
+</div>
+
+<section style="padding-top:70px; padding-bottom:70px;">
+  <div class="section-head">
+    <div class="section-eyebrow">Everyday Phrases</div>
+    <h2 class="section-title">よく使う表現</h2>
+  </div>
+  <div class="phrase-strip">
+    <div class="phrase-chip"><div class="word">thylru</div><div class="jp">ありがとう</div></div>
+    <div class="phrase-chip"><div class="word">shen゛</div><div class="jp">ごめんなさい</div></div>
+    <div class="phrase-chip"><div class="word">myl-e?</div><div class="jp">こんにちは</div></div>
+    <div class="phrase-chip"><div class="word">vi myl゛</div><div class="jp">さようなら</div></div>
+    <div class="phrase-chip"><div class="word">pon-a</div><div class="jp">嬉しい</div></div>
+    <div class="phrase-chip"><div class="word">zuz-a</div><div class="jp">悲しい</div></div>
+    <div class="phrase-chip"><div class="word">rash-a</div><div class="jp">怖い</div></div>
+    <div class="phrase-chip"><div class="word">yuaa!</div><div class="jp">びっくり!</div></div>
+    <div class="phrase-chip"><div class="word">nel pel-a</div><div class="jp">すき</div></div>
+    <div class="phrase-chip"><div class="word">a</div><div class="jp">はい</div></div>
+    <div class="phrase-chip"><div class="word">az゛</div><div class="jp">いいえ</div></div>
+    <div class="phrase-chip"><div class="word">yu!</div><div class="jp">わかった</div></div>
+    <div class="phrase-chip"><div class="word">yuuu</div><div class="jp">だめ〜</div></div>
+  </div>
+</section>
+
+<section class="story">
+  <div class="story-inner">
+    <div class="story-title-native">hana ru゛</div>
+    <div class="story-title-jp">花が分けるもの</div>
+
+    <div class="story-line">
+      <div class="story-conlang">mi ily-i, aka lyl-y<span class="echo">゛</span>.</div>
+      <div class="story-jp">私は歩いていた、空はわずかに(何かを湛えて)……</div>
+    </div>
+    <div class="story-line">
+      <div class="story-conlang">aka-y<span class="echo">゛</span>, ri hana nu-i mi.</div>
+      <div class="story-jp">空が湛え続ける中で……一輪の花を、私は見つけた。</div>
+    </div>
+    <div class="story-line">
+      <div class="story-conlang">hana syl-a<span class="echo">゛</span>, et thyl-y<span class="echo">゛</span>.</div>
+      <div class="story-jp">花は満ちていた……そして、やさしさの時間が今も続いていた。</div>
+    </div>
+    <div class="story-line">
+      <div class="story-conlang">mi oka-a. ri mamm-e?</div>
+      <div class="story-jp">私は待つ。あなたは満たされていますか?</div>
+    </div>
+    <div class="story-line">
+      <div class="story-conlang">mylpyl nu-i mi et ri.</div>
+      <div class="story-jp">のようぴょきが、私と彼女(花)を見つけた。</div>
+    </div>
+    <div class="story-line">
+      <div class="story-conlang">min ruma-a, aka<span class="echo">゛</span> vine-y<span class="echo">゛</span>.</div>
+      <div class="story-jp">私たちはご飯を分け合った。空の余韻は、今もずっと続いている……</div>
+    </div>
+  </div>
+</section>
+
+<section class="story dark">
+  <div class="story-inner">
+    <div class="story-title-native">keth vora゛</div>
+    <div class="story-title-jp">けてゃなの戦士</div>
+    <p class="story-intro">昔、けてゃなは自分の足で歩ける、大きな大きな種族だった。ある時、ルスュルリの中で最も強い戦士ヴァョヨが、けてゃなを花に封じた。けてゃなは動けなくなったが、今も近づいたルスュルリを、耳からゆっくり食べているのだという──</p>
+
+    <div class="story-line">
+      <div class="story-conlang">keth vora, thur-i<span class="echo">゛</span>.</div>
+      <div class="story-jp">けてゃなの戦士、それは強かった……</div>
+    </div>
+    <div class="story-line">
+      <div class="story-conlang">Vayoyo, ruthylri thur-y<span class="echo">゛</span> vora, keth yau-i ri.</div>
+      <div class="story-jp">ヴァョヨ── ルスュルリの中で最も強い戦士──が、けてゃなを封じた。</div>
+    </div>
+    <div class="story-line">
+      <div class="story-conlang">keth ily-e<span class="echo">゛</span>... vine-i<span class="echo">゛</span>.</div>
+      <div class="story-jp">けてゃなは、もう歩けない……(それが)長く続いている。</div>
+    </div>
+    <div class="story-line">
+      <div class="story-conlang">et ri nu-a<span class="echo">゛</span>, ruthylri nu-i ri, ri ruma-a<span class="echo">゛</span>.</div>
+      <div class="story-jp">そして今も── 近づいたルスュルリを見つけると、けてゃなはそれを食べる……</div>
+    </div>
+  </div>
+</section>
+
+<section id="dictionary">
+  <div class="section-head">
+    <div class="section-eyebrow">Lexicon</div>
+    <h2 class="section-title">辞書</h2>
+  </div>
+
+  <div class="controls" id="tagControls"></div>
+  <div class="search-wrap">
+    <input id="search" type="text" placeholder="単語や意味で検索…">
+  </div>
+
+  <div class="grid" id="grid"></div>
+  <div class="empty-state" id="emptyState">見つかりませんでした……まだこの言葉は生まれていないのかもしれません</div>
+</section>
+
+<section id="grammar">
+  <div class="section-head">
+    <div class="section-eyebrow">Grammar</div>
+    <h2 class="section-title">文法</h2>
+  </div>
+
+  <div class="grammar-grid">
+    <div class="grammar-row"><div class="grammar-mark mono">-a</div><div class="grammar-desc">現在形。今まさにそうである。</div></div>
+    <div class="grammar-row"><div class="grammar-mark mono">-i</div><div class="grammar-desc">過去形。過去にそうだった。</div></div>
+    <div class="grammar-row"><div class="grammar-mark mono">-y</div><div class="grammar-desc">残響形。過去に始まり、今も続いている。</div></div>
+    <div class="grammar-row"><div class="grammar-mark mono">-e</div><div class="grammar-desc">疑問形。問いかけ。</div></div>
+  </div>
+
+  <div class="echo-note">
+    <div class="word">゛</div>
+    <div style="margin-top:10px;">余情記号 — 言葉にしきれない感情の震え。意味の余白。文末に添えて、語り終えないまま余韻を残す。</div>
+  </div>
+
+  <div class="echo-note" style="margin-top:16px;">
+    <div class="word">nel ○○-a</div>
+    <div style="margin-top:10px;">「〜したい」— 望みを表す語根。動詞的に使いたい語根+語尾の前に置く。例:<span class="word">nel ruma-a</span> = ごはんが食べたい</div>
+  </div>
+
+  <div class="echo-note" style="margin-top:16px;">
+    <div class="word">S → O → V</div>
+    <div style="margin-top:10px;">語順は主語→目的語→動詞(SOV)。形容詞は名詞の前。例:<span class="word">mi syl ruma-a</span> = 私は豊かなごはんを食べる</div>
+  </div>
+
+  <div class="grammar-grid" style="margin-top:16px;">
+    <div class="grammar-row"><div class="grammar-mark mono">un</div><div class="grammar-desc">何</div></div>
+    <div class="grammar-row"><div class="grammar-mark mono">ur</div><div class="grammar-desc">誰</div></div>
+    <div class="grammar-row"><div class="grammar-mark mono">uv</div><div class="grammar-desc">どこ</div></div>
+    <div class="grammar-row"><div class="grammar-mark mono">ul</div><div class="grammar-desc">いつ</div></div>
+    <div class="grammar-row"><div class="grammar-mark mono">uk</div><div class="grammar-desc">なぜ</div></div>
+  </div>
+</section>
+
+<footer>第五宇宙▫︎◇ｭ!星23区画語 — ruthylri(独ュ゛)の言語資料より</footer>
+
+<script>
+  // ripple background
+  const field = document.getElementById('rippleField');
+  const rippleSpecs = [
+    {top:'20%', left:'30%', size:120, delay:0},
+    {top:'60%', left:'70%', size:160, delay:1.5},
+    {top:'75%', left:'20%', size:90, delay:3},
+    {top:'30%', left:'80%', size:140, delay:4.5},
+  ];
+  rippleSpecs.forEach(r=>{
+    const el = document.createElement('div');
+    el.className = 'ripple';
+    el.style.top = r.top;
+    el.style.left = r.left;
+    el.style.width = r.size+'px';
+    el.style.height = r.size+'px';
+    el.style.marginLeft = (-r.size/2)+'px';
+    el.style.marginTop = (-r.size/2)+'px';
+    el.style.animationDelay = r.delay+'s';
+    field.appendChild(el);
+  });
+
+  // dictionary data
+  const DATA = [
+    {word:'myl', pos:'名詞', meanings:['茹で汁','素敵なことの残響','ポジティブな気持ち','心に残る暖かさ']},
+    {word:'pyl', pos:'名詞', meanings:['ふわふわしたもの','柔らかい塊','もふもふ']},
+    {word:'mylpyl', pos:'名詞', meanings:['のようぴょき(ペットとして飼われる四つ目の生き物)','幸せなふわふわ']},
+    {word:'hana', pos:'名詞', meanings:['花','美しいもの','心を和らげるもの','季節を知らせるもの']},
+    {word:'vel', pos:'名詞', meanings:['大まかな時間','時の流れ','季節や出来事の経過']},
+    {word:'thyl', pos:'名詞', meanings:['やさしさのじかん','心が落ち着くひととき']},
+    {word:'ruma', pos:'名詞', meanings:['ごはん','分け合う食べ物']},
+    {word:'ma', pos:'名詞', meanings:['満たされるもの','ご飯のようなもの']},
+    {word:'aka', pos:'名詞', meanings:['空','広がるところ','見上げる先']},
+
+    {word:'lyl', pos:'形容詞', meanings:['小さい','少ない','わずかな','ささやかな']},
+    {word:'syl', pos:'形容詞', meanings:['大きい','多い','豊かな','満ちた']},
+    {word:'bud', pos:'形容詞', meanings:['短い','若い','未成熟な','途中である']},
+    {word:'vine', pos:'形容詞', meanings:['長い','続く','伸びている']},
+    {word:'mamm', pos:'形容詞', meanings:['いっぱい','満腹','満たされた','十分な']},
+    {word:'thur', pos:'形容詞', meanings:['強い','力がある']},
+    {word:'vol', pos:'形容詞', meanings:['良い']},
+    {word:'zel', pos:'形容詞', meanings:['悪い']},
+    {word:'nev', pos:'形容詞', meanings:['新しい']},
+    {word:'kor', pos:'形容詞', meanings:['古い']},
+    {word:'fir', pos:'形容詞', meanings:['熱い']},
+    {word:'fros', pos:'形容詞', meanings:['冷たい']},
+
+    {word:'vilhana', pos:'名詞', meanings:['光る花(夜になると光る)','手元の光がわりになる花']},
+    {word:'vunhana', pos:'名詞', meanings:['鳴る花(音が鳴る花)']},
+    {word:'kethana', pos:'名詞', meanings:['常にこちらを向く花(けてゃな)','独ュ゛たちを食うという噂があったりなかったり','耳からゆっくり丸齧りする、と言われている']},
+
+    {word:'ru', pos:'語根', meanings:['分ける','分類する','整理する','居場所を作る']},
+    {word:'ily', pos:'語根', meanings:['歩く','進む']},
+    {word:'nu', pos:'語根', meanings:['見つける','出会う']},
+    {word:'et', pos:'語根', meanings:['そして','〜と(接続)']},
+    {word:'oka', pos:'語根', meanings:['待つ','留まる']},
+    {word:'nel', pos:'語根', meanings:['望む','願う(〜したい、を作る)']},
+    {word:'vil', pos:'語根', meanings:['光る','灯る','微かに輝く']},
+    {word:'vun', pos:'語根', meanings:['震えて音になる','共鳴する']},
+    {word:'keth', pos:'語根', meanings:['見つめる','離れない視線','見張る']},
+    {word:'nur', pos:'語根', meanings:['育てる','育てる人','世話をする']},
+    {word:'yau', pos:'語根', meanings:['封じる','閉じ込める','動けなくする']},
+    {word:'tal', pos:'語根', meanings:['言う']},
+    {word:'lis', pos:'語根', meanings:['聞く']},
+    {word:'vey', pos:'語根', meanings:['見る(見つける「nu」とは別)']},
+    {word:'fas', pos:'語根', meanings:['走る']},
+    {word:'zom', pos:'語根', meanings:['眠る']},
+    {word:'wen', pos:'語根', meanings:['起きる']},
+    {word:'kir', pos:'語根', meanings:['書く']},
+    {word:'lom', pos:'語根', meanings:['歌う']},
+    {word:'yuh', pos:'語根', meanings:['笑う(ユフフフ、という感じの笑い方)']},
+    {word:'vem', pos:'語根', meanings:['泣く']},
+    {word:'mun', pos:'語根', meanings:['食べる']},
+    {word:'lub', pos:'語根', meanings:['飲む']},
+    {word:'yol', pos:'語根', meanings:['行く']},
+    {word:'yon', pos:'語根', meanings:['来る']},
+    {word:'dol', pos:'語根', meanings:['あげる']},
+    {word:'dor', pos:'語根', meanings:['もらう']},
+    {word:'fen', pos:'語根', meanings:['作る']},
+    {word:'hev', pos:'語根', meanings:['助ける']},
+    {word:'tep', pos:'語根', meanings:['触る']},
+
+    {word:'shen', pos:'語根', meanings:['嫌な思いをさせる','傷つける']},
+    {word:'pon', pos:'語根', meanings:['跳ねる','嬉しい']},
+    {word:'zuz', pos:'語根', meanings:['沈む','悲しい']},
+    {word:'rash', pos:'語根', meanings:['逃げる','怖い']},
+    {word:'pel', pos:'語根', meanings:['抱きつく','寄り添う','くっつく']},
+
+    {word:'thylru', pos:'表現', meanings:['ありがとう(やさしさの時間を分けてくれて)']},
+    {word:'shen゛', pos:'表現', meanings:['ごめんなさい(あなたに嫌な思いをさせました)']},
+    {word:'myl-e?', pos:'表現', meanings:['こんにちは(今、良い感じですか?)']},
+    {word:'vi myl゛', pos:'表現', meanings:['さようなら(あなたに、茹で汁を……)']},
+    {word:'pon-a', pos:'表現', meanings:['嬉しい(今跳ねている)']},
+    {word:'zuz-a', pos:'表現', meanings:['悲しい(今沈んでいる)']},
+    {word:'rash-a', pos:'表現', meanings:['怖い(今逃げたい気持ち)']},
+    {word:'yuaa!', pos:'表現', meanings:['びっくり!']},
+    {word:'nel pel-a', pos:'表現', meanings:['すき(抱きつきたい)']},
+    {word:'a', pos:'表現', meanings:['はい']},
+    {word:'az゛', pos:'表現', meanings:['いいえ']},
+    {word:'mi [名前]-a', pos:'表現', meanings:['私は[名前]です(自己紹介)']},
+    {word:'mi nel thylru-a゛', pos:'表現', meanings:['よろしくお願いします']},
+    {word:'yu!', pos:'表現', meanings:['わかった!/うん!(肯定)']},
+    {word:'yuuu', pos:'表現', meanings:['だめ/いや(否定、少し困ったような伸ばし方)']},
+    {word:'vol-a゛', pos:'表現', meanings:['大丈夫(良い……)']},
+
+    {word:'thyl nur', pos:'複合語', meanings:['ちぬー — 花守(やさしさの時間を育てる者)']},
+    {word:'ruthylri', pos:'固有名詞', meanings:['ルスュルリ — 独ュ゛たちの種族名(やさしさを分け合う者たち)','ru(分ける)+ thyl(やさしさのじかん)+ ri(それぞれの存在)']},
+    {word:'vora', pos:'固有名詞', meanings:['戦士']},
+    {word:'Vayoyo', pos:'固有名詞', meanings:['ヴァョヨ — ルスュルリの中で最も強い戦士','けてゃなを封じた者']},
+
+    {word:'un', pos:'語根', meanings:['何(疑問詞)']},
+    {word:'ur', pos:'語根', meanings:['誰(疑問詞)']},
+    {word:'uv', pos:'語根', meanings:['どこ(疑問詞)']},
+    {word:'ul', pos:'語根', meanings:['いつ(疑問詞)']},
+    {word:'uk', pos:'語根', meanings:['なぜ(疑問詞)']},
+
+    {word:'fo', pos:'数字', meanings:['0(ゼロ)']},
+    {word:'la', pos:'数字', meanings:['1']},
+    {word:'li', pos:'数字', meanings:['2']},
+    {word:'ly', pos:'数字', meanings:['3']},
+    {word:'le', pos:'数字', meanings:['4']},
+    {word:'na', pos:'数字', meanings:['5']},
+    {word:'ni', pos:'数字', meanings:['6']},
+    {word:'ny', pos:'数字', meanings:['7']},
+    {word:'ne', pos:'数字', meanings:['8']},
+    {word:'sa', pos:'数字', meanings:['9']},
+    {word:'si', pos:'数字', meanings:['10']},
+    {word:'sili', pos:'数字', meanings:['20(si + li、10×2)']},
+    {word:'sily', pos:'数字', meanings:['30(si + ly、10×3)']},
+    {word:'sile', pos:'数字', meanings:['40(si + le、10×4)']},
+    {word:'si la', pos:'数字', meanings:['11(10+1)']},
+    {word:'sili la', pos:'数字', meanings:['21(20+1)']},
+
+    {word:'mi / min', pos:'代名詞', meanings:['私 / 私たち']},
+    {word:'vi / vin', pos:'代名詞', meanings:['あなた / あなたたち']},
+    {word:'ri / rin', pos:'代名詞', meanings:['彼・彼女・それ(無機物にも使用可) / 彼らそれら']},
+  ];
+
+  const POS_ORDER = ['すべて','表現','名詞','形容詞','語根','複合語','固有名詞','数字','代名詞'];
+  const tagControls = document.getElementById('tagControls');
+  let activeTag = 'すべて';
+  let query = '';
+
+  POS_ORDER.forEach(tag=>{
+    const btn = document.createElement('button');
+    btn.className = 'tag-btn' + (tag===activeTag ? ' active' : '');
+    btn.textContent = tag;
+    btn.dataset.tag = tag;
+    btn.addEventListener('click', ()=>{
+      activeTag = tag;
+      document.querySelectorAll('.tag-btn').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      render();
+    });
+    tagControls.appendChild(btn);
+  });
+
+  document.getElementById('search').addEventListener('input', (e)=>{
+    query = e.target.value.trim().toLowerCase();
+    render();
+  });
+
+  function render(){
+    const grid = document.getElementById('grid');
+    const empty = document.getElementById('emptyState');
+    grid.innerHTML = '';
+
+    const filtered = DATA.filter(entry=>{
+      const tagMatch = activeTag === 'すべて' || entry.pos === activeTag;
+      const text = (entry.word + ' ' + entry.meanings.join(' ')).toLowerCase();
+      const queryMatch = query === '' || text.includes(query);
+      return tagMatch && queryMatch;
+    });
+
+    if(filtered.length === 0){
+      empty.style.display = 'block';
+    } else {
+      empty.style.display = 'none';
+    }
+
+    filtered.forEach(entry=>{
+      const card = document.createElement('div');
+      card.className = 'card';
+      card.innerHTML = `
+        <div class="card-word">${entry.word}</div>
+        <div class="card-pos mono">${entry.pos}</div>
+        <ul class="card-meanings">
+          ${entry.meanings.map(m=>`<li>${m}</li>`).join('')}
+        </ul>
+      `;
+      grid.appendChild(card);
+    });
+  }
+
+  render();
+
+  const scriptToggle = document.getElementById('scriptToggle');
+  scriptToggle.addEventListener('click', ()=>{
+    document.body.classList.toggle('script-mode');
+    scriptToggle.classList.toggle('active');
+  });
+</script>
+
+</body>
+</html>
